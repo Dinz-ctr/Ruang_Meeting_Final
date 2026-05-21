@@ -1,0 +1,9 @@
+<style>
+    body { background-color: #f0f2f5; font-family: 'Segoe UI', sans-serif; }
+    .card { border: none; border-radius: 20px; transition: 0.3s; box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+    .card:hover { transform: translateY(-5px); box-shadow: 0 15px 30px rgba(0,0,0,0.1); }
+    .stat-card { padding: 30px; }
+    .stat-card h6 { color: rgba(255,255,255,0.8); font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+    .stat-card h2 { font-size: 2.5rem; font-weight: 800; }
+    .navbar { background: linear-gradient(135deg, #4e54c8, #8f94fb); }
+</style>

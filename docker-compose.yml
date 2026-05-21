@@ -1,0 +1,11 @@
+version: '3.8'
+services:
+  web:
+    image: php:8.2-apache
+    container_name: smart-meeting-web
+    ports:
+      - "8080:80"
+    volumes:
+      - .:/var/www/html
+    # Aktifkan ekstensi mysqli agar bisa konek ke MySQL
+    command: bash -c "docker-php-ext-install mysqli && apache2-foreground"
